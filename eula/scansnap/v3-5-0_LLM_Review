@@ -1,0 +1,66 @@
+Review via Claude (Opus 4.5)
+
+Privacy Concerns
+Data Collection (Section 10):
+
+Collects: Product serial number, locale info, and hashed GUID/UUID from your device
+States it "does not personally identify you" but these identifiers can be quite persistent
+No opt-out mechanism mentioned
+
+ScanSnap Service Linkage Function (Section 1.6) - This is the bigger concern:
+
+If you use third-party integrations, PFU collects:
+
+Image data you upload
+Scan settings, image quality, color mode
+Error types, file sizes, number of images
+Model name, IP address, device type
+
+
+You consent by using the feature - no separate opt-in
+"Processed in accordance with ScanSnap privacy policy" (not included here)
+
+Third-Party Data (Section 5.3-5.4):
+
+Data uploaded through integrations goes to third parties, not the licensor
+Licensor explicitly disclaims liability for loss, corruption, or illegal use of your data by these providers
+
+Anti-Consumer Provisions (High Variance Items)
+Geographic Restrictions (Section 1.3):
+
+Software only works in your country of residence (EEA exception noted)
+This is unusual - most software licenses don't have geographic locks
+
+No Warranties (Section 9):
+
+Extremely broad "AS IS" disclaimer for US/Canada/Japan users
+Even outside those regions, only liable for defects that "cancel or not inconsiderably reduce" usability
+"Insignificant impairments" explicitly don't count as defects
+
+High Safety Use Disclaimer (Section 3.5):
+
+Standard but worth noting - extensive all-caps disclaimer about not using in medical, aviation, nuclear, etc.
+
+No Refunds on Service Issues (Section 5.2):
+
+If third-party integrations break, no refund even though that may be why you bought it
+
+Immediate Termination (Section 11):
+
+License can be terminated immediately for any breach
+No refund even if you paid for the software
+Must destroy all copies
+
+Mandatory Arbitration Location (Section 12.5):
+
+Must litigate in specific courts based on region (e.g., Munich for EU, Santa Clara for US)
+Waive jury trial rights
+Can be expensive if you're far from these venues
+
+Support Not Included (Section 8):
+
+Support must be purchased separately - unusual for consumer software
+
+Bottom Line
+Most concerning: The data collection on image uploads (Section 1.6) with no opt-out, combined with geographic restrictions and the complete liability waiver for third-party data handling. The "no refunds if integrations break" clause is also problematic if those features were part of your purchase decision.
+Recommendation: If privacy is important, avoid using the ScanSnap Service Linkage Function for sensitive documents. Consider whether the geographic lock affects your use case (travel, relocation, etc.).
